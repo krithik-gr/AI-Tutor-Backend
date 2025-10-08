@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+faiss-cpu
+openai
+python-dotenv
+pydantic
+tiktoken
+requests
+SpeechRecognition
+pyttsx3
+whisper
+socketio
